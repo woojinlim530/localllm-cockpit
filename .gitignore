@@ -1,0 +1,7 @@
+node_modules/
+data/
+.DS_Store
+*.zip
+SPRINT_PLAN.json
+__pycache__/
+*.pyc

@@ -1,0 +1,14 @@
+{
+  "name": "localllm-cockpit",
+  "version": "0.1.0",
+  "description": "Local-first hybrid LLM router, cost-savings telemetry server, and MCP developer cockpit for Qwen4, Ollama, llama.cpp, and cloud fallbacks.",
+  "type": "module",
+  "main": "src/server.mjs",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "demo": "node src/server.mjs --demo",
+    "mcp": "node src/mcp.mjs --demo",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT"
+}
