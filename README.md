@@ -75,3 +75,12 @@ The open-core router & dashboard in this repo is MIT-licensed. If you want the c
 - Drop-in **Continue (`continue-config.yaml`)** & **Cline (`cline-openai-local.json`)** profiles + `qwen4_hardware_doctor.py` & `hardware_matrix.csv`
 
 -> **[Download LocalLLM Cockpit Pro on Gumroad (`20% off` with `PH20`: `$15.20`)](https://sellerprohq.gumroad.com/l/localllm-cockpit/PH20)**
+
+---
+
+## Hardware VRAM & Model Benchmark Reference (`localaihardware.dev`)
+
+Plan which local models fit your GPU or Apple Silicon unified memory before configuring routing rules:
+- **[Local AI Hardware Calculator (532 Verified Models)](https://localaihardware.dev/)**
+- **[Inline GPQA / DeepSWE / MMLU-Pro Benchmarks](https://localaihardware.dev/?mode=benchmarks)**
+- **[Qwen4-35B-A3B Hardware Guide](https://localaihardware.dev/models/qwen4-35b-a3b)** · **[RTX 5090 32GB](https://localaihardware.dev/gpu/rtx-5090)** · **[RTX 4090 24GB](https://localaihardware.dev/gpu/rtx-4090)** · **[RAM Offload Guide](https://localaihardware.dev/guides/ram-offload-local-llm)**
